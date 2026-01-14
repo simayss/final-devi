@@ -1,0 +1,35 @@
+.content {
+  text-align: center; /*yatayda ortalama*/
+  padding: 20px; /*içerik ve kenarlar arasına boşluk*/
+  min-height: 60vh; /*yüksekliğin %60ı kadar yer kaplaması*/
+  transition: background 0.5s; /*arka plan rengi değiştirirken yumuşak geçiş*/
+}
+
+input { /*şehir adı girilen alan*/
+  padding: 10px;
+  width: 200px;
+  margin-right: 10px; /*butonla arasındaki mesafe*/
+  border-radius: 5px; /*yuvarlak köşe*/
+  border: 1px solid #ccc; /*çerçeve rengi*/
+}
+
+button {
+  padding: 10px 15px; /*dikeyde 10px, yatayda 15px boşluk*/
+  border: none; /*çerçeveyi sil*/
+  border-radius: 5px; /*yuvarlak köşe*/
+  background-color: #0077cc; /*buton arka plan rengi*/
+  color: white; /*yazı rengi*/
+  cursor: pointer; /*tıklanabilir olduğunu belli et*/
+}
+
+button:hover {
+  background-color: #005fa3; /*fare butona gelince daha koyu bir mavi olur*/
+}
+
+.weather-card {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 10px;
+  display: inline-block;
+  background: #ccc;
+}
